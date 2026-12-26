@@ -1,5 +1,27 @@
 # Changelog
 
+## Build 107　·　Updates that wait for you
+
+25 December 2026　·　Windows x64
+
+**Already on build 106?** Open **Settings → Updates → Check now**. The existing updater will show 107. Finish active transfers before installing this release. The new scheduling controls apply to updates you install **from 107 onward**.
+
+| Your choice | What happens |
+| --- | --- |
+| **After transfers** | Confirm once, then leave Drift open. It waits for transfers to finish or be canceled, counts five quiet seconds, tests the new window and restarts. A new transfer or input restarts the timer. |
+| **Later** | A shortcut stays in the title bar. You decide when to return to the update. |
+| **Skip this build** | Drift hides the reminder for this version. You can still find it in Settings. |
+
+If Drift is waiting, check for paused transfers, sends awaiting approval or an unsent draft. Closing the app cancels the scheduled install.
+
+### A smoother send screen
+
+- **Transfer history** shows the local date and time of verified receipt or confirmed delivery. Existing history without a timestamp stays undated.
+- **Liquid motion** fills the main glass on launch, then settles. Buttons react smoothly as you hover, press and release. Turn off Liquid motion in Appearance for an instant opening.
+- **Opening another copy** brings the running build forward or offers a switch to the newer one. If the earlier app is busy or the window is ambiguous, Drift lets you close it when ready and retry.
+
+The in-app updater checks a signed package, opens a test window and keeps the previous EXE beside the app after switching.
+
 ## Build 106　·　A clearer view of every transfer
 
 25 December 2026　·　Windows x64
