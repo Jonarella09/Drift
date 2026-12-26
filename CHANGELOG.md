@@ -1,5 +1,31 @@
 # Changelog
 
+## Build 112　·　Files first
+
+26 December 2026　·　Windows x64
+
+**Click a friend to send files.** Their name and color stay with the drop area. Open **Messages** or **Shared files** beside their name, and use the back arrow to return. The title bar and empty window areas are easier to drag.
+
+### Quick send on Windows
+
+* **X now keeps Drift running in the tray by default.** Click the tray icon to open Drift, choose a friend for an always-on-top drop window, or select **Exit Drift** to quit. Review the selected files before clicking **Send**.
+* **Settings → Windows** lets you change this behavior and enable **Send with Drift** in File Explorer. On Windows 11, right-click a local file or folder and choose **Show more options**. Pick the recipient inside Drift.
+
+### Messages and files
+
+* Click to place the caret, drag to select, undo and redo, or move by word with Ctrl and the arrow keys. In chat, **Shift+Enter** starts a line and **Enter** sends. Messages support bold, italics and inline code. Earlier versions receive line breaks as spaces.
+* Review individual photo and video offers in chat. View supported thumbnails after download. Browse batches, file sizes and paths in **Shared files**. Move a verified local download to the Recycle Bin with confirmation. Your friend's original is unaffected.
+
+### Transfer speed and recovery
+
+* **Transfers → select a transfer → Speed details** compares file work, encryption, network waits and verification. Both peers need build 112 for both columns. A long wait can involve either connection, the other PC or a relay.
+* Faster checks for active connections and fewer copies in the encrypted transfer path. Speed still depends on the route and both devices.
+* Drift checks available space against pending downloads. If space runs low, free up room on the receiving drive and choose **Resume**.
+
+Use **Settings → Updates → Check now** on both PCs to get the new features. Older builds can still exchange files.
+
+---
+
 ## Build 111　·　Introduce two friends
 
 26 December 2026　·　Windows x64
