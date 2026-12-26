@@ -1,5 +1,29 @@
 # Changelog
 
+## Build 111　·　Introduce two friends
+
+26 December 2026　·　Windows x64
+
+**Introduce two friends from a conversation.** All three people need Drift 111 or later. Open **Settings → Updates → Check now**, then let the apps reconnect.
+
+### How to introduce friends
+
+1. Open Luna’s chat and choose **Introduce**.
+2. Select Brian, review their display names, then choose **Send introduction**.
+3. Luna and Brian each get a separate card in their chat with you. They choose **Review** and then **Connect** or **Decline**.
+
+Both friends must accept and connect within **15 minutes**. Once both cards arrive, you can close Drift. Their new chat and file transfers work independently.
+
+### What gets shared
+
+Each person sees the other’s display name and who introduced them. Drift creates a fresh, one-time invitation. Your private nicknames, chat history and existing connection keys stay private.
+
+Only accept introductions from someone you trust. Direct connections may reveal your IP address to the other person. **Delivered** confirms that the card arrived. Decisions are private, so if one friend declines, the other may see **Waiting** until the invitation expires.
+
+### Messages and links
+
+This build includes the new conversations from 110. Select a friend to reply, open **Links** for shared addresses, or use **Copy all** to copy a message’s links one per line. Regular messaging still works with friends using 109 or later.
+
 ## Build 110　·　Conversations with friends
 
 26 December 2026　·　Windows x64
