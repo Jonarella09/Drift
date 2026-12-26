@@ -1,5 +1,23 @@
 # Changelog
 
+## Build 108　·　Drift in your color
+
+25 December 2026　·　Windows x64
+
+**Already on build 107?** Open **Settings → Updates → Check now**. Choose **Download & install** when ready, or **After transfers** if you have a transfer in progress. Drift checks the new window before switching and keeps the previous version beside the app.
+
+### Find Drift again
+
+In **Settings → General**, choose **Add to desktop**, **Add to Start menu**, or both. Once you add it to Start, press the Windows key and type **Drift**.
+
+Both shortcuts point to the same app. The in-app updater keeps that location. Keep the EXE in a writable folder you plan to use long term. Moving or deleting it manually can break a shortcut.
+
+### A glass loop in your color
+
+- **A clean silhouette.** The loop stands on its own against light and dark backgrounds, with nine icon sizes from 16 to 256 pixels.
+- **A moving waterline.** Watch the loop fill on launch and move with the glass. Switch off **Liquid motion** in **Appearance** for a still logo.
+- **Eight themes.** The running window icon and shortcuts follow your color. Windows can cache a pinned icon. The standalone EXE keeps the Ruby mark.
+
 ## Build 107　·　Updates that wait for you
 
 25 December 2026　·　Windows x64
