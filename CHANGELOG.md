@@ -1,5 +1,27 @@
 # Changelog
 
+## Build 110　·　Conversations with friends
+
+26 December 2026　·　Windows x64
+
+**Click a friend to read and reply.** Saved messages from build 109 appear in the conversation automatically. Open **Settings → Updates → Check now** to get the new layout.
+
+### Messages have their own place
+
+- Press **Enter** or choose **Send** in a conversation to reply immediately. In **Send files**, sending text alone still asks for confirmation.
+- Pick another friend and come back to your draft. Unsent text and file selections stay with each friend until you close Drift.
+- **Messages** and **Transfers** show separate counts for unread messages and file offers. Drop a file onto a conversation to share it with that friend.
+
+### When someone sends several links
+
+The first three distinct addresses each get a **Copy** button. **Copy all** puts all the links from that message on the clipboard, one per line. Select **All 6 links** on a six-link message to see the full list.
+
+Choose **Links** beside a friend's name to browse addresses from both of you, including links in file notes. Select a row to read its original message. Drift never opens shared links automatically.
+
+### Compatibility
+
+Both people need Drift 109 or later to exchange messages. You can use the new conversation view in 110 while a friend stays on 109. Your history stays on this PC. **Delivered** means the other app saved the message.
+
 ## Build 109　·　Messages and links
 
 25 December 2026　·　Windows x64
