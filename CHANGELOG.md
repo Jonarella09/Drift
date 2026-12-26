@@ -1,5 +1,27 @@
 # Changelog
 
+## Build 109　·　Messages and links
+
+25 December 2026　·　Windows x64
+
+**Both people need Drift 109 or later to exchange standalone messages.** Open **Settings → Updates → Check now** to get this build. Keep using your existing friends list.
+
+### Share a thought or a link
+
+1. Pick a friend. Type or paste into the note box with no files attached.
+2. Choose **Send**, review the recipient and the text, then select **Send message**.
+3. Your friend opens **Transfers → Receiving** and chooses **Copy message** or **Copy link**. Arrows switch between links. For a note attached to files, choose **View note**.
+
+Drift never visits received links automatically. Messages wait on the sender’s PC until both copies connect. **Delivered** means the receiving app saved the message. There are no read receipts.
+
+### Sharing across versions
+
+Open the three dots next to a friend to see their last reported build and supported features. Earlier versions show **Build not reported** and can still exchange files with attached notes. If the apps have no protocol in common, Drift pauses sharing and recommends updating.
+
+### Credits
+
+Find **Credits** at the bottom of **Settings → General**. Built with Blood and [Haivision SRT](https://www.haivision.com/products/srt-secure-reliable-transport/), with visual inspiration from Leech. Thanks to [Magic Wormhole](https://magic-wormhole.readthedocs.io/en/latest/transit.html) for the transit relay, [Cloudflare](https://developers.cloudflare.com/realtime/turn/) for STUN and [GitHub Releases](https://github.com/Jonarella09/Drift/releases) for release hosting.
+
 ## Build 108　·　Drift in your color
 
 25 December 2026　·　Windows x64
