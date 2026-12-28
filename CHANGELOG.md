@@ -1,5 +1,19 @@
 # Changelog
 
+## Build 113　·　Start in the tray
+
+28 December 2026　·　Windows x64
+
+**Start Drift in the tray when you sign in.** Open **Settings → Windows** and turn on **Start with Windows**. It starts off so each person can choose.
+
+* Drift can receive offers in the background. You still decide which files to accept.
+* Open Drift from its tray icon or launch the EXE to bring up the full window. A second startup request leaves the running app alone.
+* **Close to tray** controls the X button separately. Choose **Exit Drift** from the tray menu to quit for this session.
+
+Keep the EXE in a permanent location. If you move it, switch **Start with Windows** off and back on in the new copy.
+
+---
+
 ## Build 112　·　Files first
 
 26 December 2026　·　Windows x64
