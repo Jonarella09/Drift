@@ -1,5 +1,19 @@
 # Changelog
 
+## Build 114　·　Find Drift in Start
+
+28 December 2026　·　Windows x64
+
+**Open Drift once, then find it from Windows Search.** Build 114 adds a Start menu shortcut automatically for the current Windows account. Press the Windows key and type **Drift**. Windows may take a moment to show the new entry.
+
+* Moved or renamed the EXE? Exit the running copy from the tray and open the new one. Drift updates the shortcut it created.
+* A different app's shortcut stays in place. If the name is taken, look for **Drift - Share files**.
+* Prefer to keep Drift out of Start? Turn off **Settings → General → Start menu**. Drift remembers this choice.
+
+Save the EXE somewhere you plan to keep it. A desktop shortcut and starting Drift at sign-in remain separate choices.
+
+---
+
 ## Build 113　·　Start in the tray
 
 28 December 2026　·　Windows x64
